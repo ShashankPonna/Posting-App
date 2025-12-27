@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="p-10 min-h-screen w-full bg-zinc-900 text-white">
+      <form action="/update/<%= post._id %>" method="post">
+        <h3>Edit your post</h3>
+        <textarea
+          name="postData"
+          id=""
+          placeholder="Whats on your mind ?"
+          class="p-2 w-1/3 border-[1px] border-zinc-500 rounded-md mt-4 resize-none"
+        ><%= post.content %>
+        </textarea
+        ><br />
+        <button type="submit" class="bg-yellow-600 px-5 py-1 mt-1 rounded-md">
+          Update Post
+        </button>
+      </form>
+    </div>
+  </body>
+</html>

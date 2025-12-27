@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+    <div class="p-10 min-h-screen w-full bg-zinc-900 text-white flex flex-col">
+        <h5 class="text-3xl py-5">Login</h5>
+        <form action="/login" method="post">
+            <input type="email" placeholder="email" name="email" class="py-2 px-4 bg-zinc-700 rounded-md">
+            <input type="text" placeholder="password" name="password" class="py-2 px-4 bg-zinc-700 rounded-md">
+            <button type="submit" class="px-5 py-2 rounded-md bg-blue-500">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
